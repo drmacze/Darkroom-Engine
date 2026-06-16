@@ -82,7 +82,7 @@
     "lefthook": "^2.1.9",
     "postcss-functions": "^4.0.2",
     "postcss-preset-env": "^11.3.0",
-    "sanity": "^5.28.0",
+    "sanity": "^6.0.0",
     "tailwindcss": "^4.3.0",
     "typescript": "^6.0.3"
   },
