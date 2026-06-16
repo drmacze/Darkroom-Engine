@@ -55,7 +55,7 @@
     "postprocessing": "^6.39.1",
     "react": "19.2.6",
     "react-dom": "19.2.6",
-    "tempus": "1.0.0-dev.17",
+    "tempus": "1.0.0-dev.18",
     "three": "0.184.0",
     "tunnel-rat": "^0.1.2",
     "zod": "^4.4.3",
